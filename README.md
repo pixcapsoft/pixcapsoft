@@ -41,6 +41,7 @@ We believe the best software is the kind you forget is even running. Small binar
 | Project | Description | Stack | Status |
 |:-------:|:------------|:-----:|:------:|
 | [**Zippy**](https://github.com/pixcapsoft/Zippy) | Cross-platform version control with zip storage | `Go` | ✅ Active |
+| [**PyRcEdit**](https://github.com/pixcapsoft/PyRcEdit) | Continued version of original RCEdit by electron | `Python` | ✅ Active |
 
 </div>
 
@@ -77,6 +78,34 @@ zippy diff v1.0 v1.1  # See what changed
 
 📦 **[Download Zippy](https://github.com/pixcapsoft/Zippy/releases)** · 📖 **[Read the Docs](https://github.com/pixcapsoft/Zippy#readme)**
 
+## ⚡ PyRcEdit — Continued RCEdit built using Python
+
+<div align="center">
+
+> *Live alternative for 'electron/rcedit'*
+
+</div>
+
+**PyRcEdit** is a modern Python reimplementation of the archived [rcedit](https://github.com/electron/rcedit) tool originally developed by GitHub/Electron.
+
+```bash
+pyrcedit "path-to-file.exe" [options...]
+```
+
+For more please visit our [repo](https://github.com/pixcapsoft/PyRcEdit).
+
+### Why PyRcEdit?
+
+```
+✦  Modify Version String attributes (e.g., *File Description*, *Company Name*).
+✦  Change Application Icons (`.ico`).
+✦ ️ Modify requested Execution Levels for UAC (`asInvoker`, `requireAdministrator`, etc.).
+✦  Inject or update Application Manifests natively.
+✦  Edit localized Resource Strings (`RT_STRING`).
+✦  Embed or replace Raw Data blobs (`RT_RCDATA`).
+✦  **Zero compilation required! Just add to PATH** once you download the PyRcEdit.exe you had add it to system PATH and can use it system widely.
+```
+
 ---
 
 ## 🛠️ Our Stack
@@ -107,18 +136,6 @@ zippy diff v1.0 v1.1  # See what changed
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![PixCap Soft's GitHub Stats](https://github-readme-stats.vercel.app/api?username=pixcapsoft&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d1a&title_color=6366f1&icon_color=f59e0b&text_color=e2e8f0)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pixcapsoft&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d1a&title_color=6366f1&text_color=e2e8f0)
-
-</div>
-
----
-
 ## 🤝 Contributing
 
 We love contributors. Seriously.
@@ -136,7 +153,7 @@ All of our projects include contribution guides. Check `CONTRIBUTION.md` in any 
 
 ## 📜 Licensing
 
-All PixCap Soft projects use custom licenses — check the `LICENSE` file in each repo for details. The name **"Zippy"** is trademarked by PixCap Soft, so if you fork and build something new, just give it a fresh name.
+All PixCap Soft projects use custom licenses — check the `LICENSE` file in each repo for details. The every names we used are trademarked by PixCap Soft, so if you fork and build something new, just give them a fresh name.
 
 ---
 
@@ -144,7 +161,7 @@ All PixCap Soft projects use custom licenses — check the `LICENSE` file in eac
 
 **Built with care. Shipped with pride.**
 
-*PixCap Soft — keeping software small since day one.*
+*PixCap Soft — keeping software small since day one.(Solo Developer)*
 
 ---
 
