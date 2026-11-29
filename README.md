@@ -40,8 +40,9 @@ We believe the best software is the kind you forget is even running. Small binar
 
 | Project | Description | Stack | Status |
 |:-------:|:------------|:-----:|:------:|
-| [**Zippy**](https://github.com/pixcapsoft/Zippy) | Cross-platform version control with zip storage | `Go` | ✅ Active |
-| [**PyRcEdit**](https://github.com/pixcapsoft/PyRcEdit) | Continued version of original RCEdit by electron | `Python` | ✅ Active |
+| [**InstMeter**](https://github.com/pixcapsoft/InstMeter) | Live network speed meter in the Windows system tray | `Rust` | ✅ Active |
+| [**Zippy**](https://github.com/pixcapsoft/Zippy) | Cross-platform version control with zip storage | `Go` | ⚠ Discontinued |
+| [**PyRcEdit**](https://github.com/pixcapsoft/PyRcEdit) | Continued version of original RCEdit by electron | `Python` | ⚠ Discontinued |
 
 </div>
 
